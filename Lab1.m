@@ -33,13 +33,4 @@ title('3Hz Discrete Sine Wave');
 grid on;
 
 
-figure(3)
-plot(t, scaled_x_t);
-grid on
-hold on 
-stem (nTs, scaled_x_d, "filled")
-title('3Hz Continuous & Discrete Time Sine Wave')
-legend('Continuous Time Signal', 'Discrete Time Signal')
-xlabel('Time (s)')
-ylabel('Amplitude')
-hold off 
+
